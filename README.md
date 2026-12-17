@@ -1,8 +1,5 @@
 # Михаил Чапурин
 
-Frontend разработчик  
-React · Next.js · TypeScript · Node.js
-
 ---
 
 ## О себе
