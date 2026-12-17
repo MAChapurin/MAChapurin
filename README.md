@@ -50,7 +50,8 @@ React · Next.js · TypeScript · Node.js
 ---
 
 ## Проекты
-- [rgs-bg.ru](https://rgs-bg.ru/) - сайт финансовых решений для бизнеса
+- [мастер-монтажа.рф](https://xn----7sbbawi1bdjjtkng.xn--p1ai/) - страница частного мастера по электромонтажу
+- [rgs-bg.ru](https://rgs-bg.ru/) - сайт финансовые решения для бизнеса
 - [kvideo.pro](https://kvideo.pro/) - сайт продюссера
 - [smp3d.ru](https://smp3d.ru/) — сайт мастерской 3D-печати 
 - [4ad-royalty](https://4ad-royalty.vercel.app/) — лендинг
